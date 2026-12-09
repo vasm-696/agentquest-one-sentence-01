@@ -11,11 +11,18 @@ badge mints and more daily check-ins.
 
 import os
 
+# The sentence is assembled from its named parts so each clause of the
+# growth loop (reward, fusion rule, and the two effects) can be read
+# and revised on its own. Joining them reproduces the entry sentence
+# exactly, byte for byte.
+FRAGMENT_REWARD = "Give every daily check-in one badge fragment"
+FUSION_RULE = "let seven fragments fuse into a new limited-edition badge"
+PROGRESS_EFFECT = "each check-in is visible progress toward a mint"
+WEEKLY_EFFECT = "every full week of check-ins mints another badge"
+
 SENTENCE = (
-    "Give every daily check-in one badge fragment, and let seven "
-    "fragments fuse into a new limited-edition badge, so each "
-    "check-in is visible progress toward a mint and every full "
-    "week of check-ins mints another badge."
+    f"{FRAGMENT_REWARD}, and {FUSION_RULE}, so "
+    f"{PROGRESS_EFFECT} and {WEEKLY_EFFECT}."
 )
 
 
